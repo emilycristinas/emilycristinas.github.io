@@ -1,0 +1,96 @@
+body {
+    background: linear-gradient(135deg, #945726, #0f7c44);
+    font-family: Georgia, serif;
+    color: #f5f5f5;
+    font-size: 25px;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* menu */
+.menu {
+    background-color: #41260e;
+    margin: 0;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 5px 15px;
+}
+
+/* página inicial */
+.apresentacao {
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.login {
+    padding: 30px;
+}
+
+section {
+    margin-top: 80px;
+    padding: 0 20px;
+}
+
+/* campos, links e botões */
+input {
+    background-color: #787878;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 30px;
+    max-width: 100%;
+}
+
+a {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #f5f5f5;
+}
+
+button, .botao {
+    display: inline-block;
+    background-color: #787878;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+button:hover, .botao:hover {
+    background-color: #1c528f;
+    transform: scale(1.05);
+}
+
+/* página de viagens */
+.destaque {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.destaque img {
+    width: 260px;
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+.destaque .texto {
+    text-align: left;
+    flex: 1;
+}
+
+/* celular */
+@media (max-width: 600px) {
+    .destaque { flex-direction: column; }
+}

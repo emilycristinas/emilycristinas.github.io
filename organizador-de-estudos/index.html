@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizador de Estudos</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+<h1>Organizador de Estudos</h1> 
+
+<div class="barraabas">
+    <button id="abacadastrar" class="aba">Cadastrar Tarefa</button>
+    <button id="abavisualizar" class="aba">Vizualizar Tarefas</button>
+</div>
+
+<section id="cadastrartarefa">
+<h2> Cadastrar Tarefa</h2>
+<form id="formtarefa">
+    <h3> Titulo da Tarefa* (Obrigatorio)</h3>
+    <input type="text" id="tarefa" placeholder="Digite o Titulo da Tarefa"><br>
+    <h3> Materia* (Obrigatorio)</h3>
+    <select id="materia">
+        <option value="">Selecione a Materia</option>
+        <option value="Algorítimos e Pensamento Computacional">Algoritimos e Pensamento Computacional</option>
+        <option value="Meio Ambiente e Cuidados de Saúde">Meio Ambiente e Cuidados de Saude</option>
+        <option value="Modelagem de Banco de Dados">Modelagem de Banco de Dados</option>
+        <option value="Desenvolvimento Front-End para WEB">Desenvolvimento Front-End para WEB</option>
+        <option value="Design Profissional">Design Profissional</option>
+    </select><br>
+    <h3> Descrição da Tarefa (Opcional)</h3>
+    <textarea id="descricaotarefa" rows="5" placeholder="Descreva um pouco sobre a tarefa"></textarea><br>
+    <button id="botaoadicionar" type="submit">Adicionar Tarefa</button>
+    <p id="mensagem"></p>
+</form>
+</section> 
+
+<section id="tarefascadastradas" hidden>
+    <h2> Tarefas Cadastradas</h2>
+    <ul id="listatarefas"></ul>
+</section>
+
+<script src="script.js"></script>
+<a href="ajuda.html">Ajuda</a>
+</body>
+</html>

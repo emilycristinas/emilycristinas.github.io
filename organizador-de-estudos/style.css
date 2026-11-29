@@ -1,0 +1,121 @@
+body{
+    background: linear-gradient(135deg, #5d409c, #0F7C73);
+    font-family: Georgia, serif;
+    color: rgb(196, 195, 195);
+    padding: 20px;
+    font-size: 25px;
+    text-align: center;
+}
+
+/*textos */
+h1 {
+    font-family: Georgia, serif;
+    color: rgb(196, 195, 195);
+    font-size: 35px;
+    text-align: center;
+}
+
+h2 {
+  line-height: 1.6;
+  color: rgb(196, 195, 195);
+  font-size: 25px;
+  text-align: center;
+}
+
+/*lista das tarefas*/
+#listatarefas{
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+h3{
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: rgb(196, 195, 195);
+}
+
+#abacadastrar{
+    line-height: 1.6;
+    color: rgb(196, 195, 195);
+    font-size: 25px;
+    text-align: center;
+}
+
+#abavisualizar{
+    line-height: 1.6;
+    color: rgb(196, 195, 195);
+    font-size: 25px;
+    text-align: center;
+}
+
+/*tarefa (digite o titulo da tarefa)*/
+#tarefa::placeholder{
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: rgb(228, 228, 228);
+}
+
+/*descricao da tarefa (design)*/
+#descricao-tarefa::placeholder{
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+/*caixa de texto*/
+textarea{
+    font-family: Georgia, serif;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+/*caixas que o usuario digita*/
+input{
+     background-color:#787878 ;
+     font-family: Georgia, serif;
+     font-size: 20px;
+     color: rgb(228, 228, 228);
+     padding: 12px 24px;
+     border-radius: 30px;
+}
+
+/*caixas que o usuario seleciona a materia*/
+select{
+    display: inline-block;
+    background-color: #787878;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: rgb(228, 228, 228);
+    padding: 12px 24px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+/*ajuda*/
+a{
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: rgb(196, 195, 195);
+}
+
+/*botoes*/
+button{
+    display: inline-block;
+    background-color:#787878;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: rgb(228, 228, 228);
+    padding: 12px 24px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+/*mudanca de cor do botao*/
+button:hover{
+    background-color: #812eaa;
+    transform: scale(1.05);
+}
+
+
