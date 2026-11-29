@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emily Cristina | Estudante de ADS · Frontend</title>
+<style>
+:root{--bg:#fdf8fb;--fg:#2a2030;--muted:#6b5f73;--card:#fff;--line:#eadff0;--accent:#a23fd1;--accent-fg:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16111b;--fg:#f3ecf7;--muted:#b7a9c2;--card:#201828;--line:#33283f;--accent:#c77dff;--accent-fg:#16111b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16111b;--fg:#f3ecf7;--muted:#b7a9c2;--card:#201828;--line:#33283f;--accent:#c77dff;--accent-fg:#16111b;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:20px 0;font-size:.95rem}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--accent)}
+.hero{padding:48px 0 32px}
+.hero small{color:var(--accent);font-weight:600;letter-spacing:.05em}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.1;margin:8px 0 14px}
+.hero p{max-width:560px;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;margin:8px 10px 0 0;padding:10px 20px;border-radius:999px;background:var(--accent);color:var(--accent-fg);text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+section{padding:32px 0;border-top:1px solid var(--line)}
+h2{font-size:1.5rem;margin:0 0 16px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;padding:0;list-style:none;margin:0}
+.chips li{padding:6px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;margin-top:10px;font-size:.8rem;padding:2px 10px;border-radius:999px;background:var(--line);color:var(--muted)}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#sobre">Sobre</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#contato">Contato</a></nav>
+
+<header class="hero">
+<small>OLÁ, EU SOU A</small>
+<h1>Emily Cristina</h1>
+<p>Estudante de Análise e Desenvolvimento de Sistemas, apaixonada por transformar ideias em interfaces bonitas e fáceis de usar. Meu foco é Frontend.</p>
+<a class="btn" href="#projetos">Ver projetos</a><a class="btn alt" href="#contato">Falar comigo</a>
+</header>
+
+<section id="sobre">
+<h2>Sobre mim</h2>
+<p>Moro em Itu, SP, tenho 18 anos e estou no 2º semestre de ADS. Estou construindo minha base em programação e me aprofundando em HTML e CSS para crescer na área de Frontend. Trabalho como estagiária administrativa em uma clínica oftalmológica, onde desenvolvo organização, comunicação e atenção aos detalhes, habilidades que levo para o desenvolvimento.</p>
+</section>
+
+<section id="habilidades">
+<h2>Habilidades</h2>
+<ul class="chips"><li>HTML</li><li>CSS</li><li>Python</li><li>C</li></ul>
+<p style="color:var(--muted)">Próximos passos: JavaScript, Git e GitHub, Figma e SQL.</p>
+</section>
+
+<section id="projetos">
+<h2>Projetos</h2>
+<div class="grid">
+
+<div class="card"><h3>Meu primeiro site pessoal</h3><p>Site de apresentação com duas páginas, menu de navegação, foto redonda e um único CSS compartilhado. Projeto de aula.</p><span class="tag">HTML · CSS · aula</span><a href="https://emilycristinas.github.io/meu-site/" style="display:block;margin-top:10px;color:var(--accent);font-weight:600;font-size:.9rem">Ver projeto</a><a href="https://github.com/emilycristinas/emilycristinas.github.io/tree/main/meu-site" style="display:block;color:var(--accent);font-weight:600;font-size:.9rem">Ver código</a></div>
+<div class="card"><h3>ViaMundo Turismo</h3><p>Site de agência de viagens com tela de login, página de destinos e layout com Flexbox. Projeto individual, feito do zero.</p><span class="tag">HTML · CSS · individual</span><a href="https://emilycristinas.github.io/viamundo-turismo/" style="display:block;margin-top:10px;color:var(--accent);font-weight:600;font-size:.9rem">Ver projeto</a><a href="https://github.com/emilycristinas/emilycristinas.github.io/tree/main/viamundo-turismo" style="display:block;color:var(--accent);font-weight:600;font-size:.9rem">Ver código</a></div>
+<div class="card"><h3>Organizador de Estudos</h3><p>Projeto em grupo (5 pessoas) para cadastrar tarefas da faculdade e marcar como concluídas. Minha parte: o CSS, com cores, fontes, botões e visual do site.</p><span class="tag">HTML · CSS · JavaScript · grupo</span><a href="https://emilycristinas.github.io/organizador-de-estudos/" style="display:block;margin-top:10px;color:var(--accent);font-weight:600;font-size:.9rem">Ver projeto</a><a href="https://github.com/emilycristinas/emilycristinas.github.io/tree/main/organizador-de-estudos" style="display:block;color:var(--accent);font-weight:600;font-size:.9rem">Ver código</a></div>
+</div>
+</section>
+
+<section id="experiencia">
+<h2>Experiência</h2>
+<div class="card"><h3>Estagiária, Auxiliar Administrativo</h3><p>Clínica Oftalmológica Prata e Pisanelli · atual<br>Atendimento a pacientes, agendamentos, organização de agenda e documentos, e suporte à equipe.</p></div>
+<h2 style="margin-top:28px">Formação</h2>
+<div class="card"><h3>Análise e Desenvolvimento de Sistemas</h3><p>Centro Universitário Nossa Senhora do Patrocínio · cursando, 2º semestre</p></div>
+</section>
+
+<section id="contato">
+<h2>Contato</h2>
+<p>Vamos conversar? Estou aberta a oportunidades de estágio e aprendizado em Frontend.</p>
+<a class="btn" href="https://www.linkedin.com/in/emily-cristina-dos-santos-15660537b">LinkedIn</a><a class="btn alt" href="https://github.com/emilycristinas">GitHub</a><a class="btn alt" href="mailto:seuemail@exemplo.com">E-mail</a>
+</section>
+</main>
+<footer><main>© 2026 Emily Cristina</main></footer>
+</body>
+</html>
