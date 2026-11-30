@@ -1,8 +1,3 @@
-/* =========================================
-   estilo.css — Aula 05
-   Um arquivo só cuida do visual do site inteiro.
-   ========================================= */
-
 /* 1. A página: fundo degradê, letra e cor do texto */
 body {
   background: linear-gradient(135deg, #522b96, #0e7466);
